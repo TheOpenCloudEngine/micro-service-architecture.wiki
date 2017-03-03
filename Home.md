@@ -11,16 +11,16 @@ Netflix OSS 와 Spring Cloud 를 기반한 MSA 아키텍처
 
 # 아키텍처 구성과 선택 오픈소스
 1. 워크로드분산엔진
-  1.1. 컨테이너 (도커)
-  1.1. 워크로드 분산 커널 (도커스왐)
+  1. 컨테이너 (도커)
+  1. 워크로드 분산 커널 (도커스왐)
 1. API 게이트웨이
-  1.1. IAM
-  1.1. API G/W
-    1.1.1. Netflix Zuul
-  1.1. MSA 간 동적 바인딩 처리
-    1.1.1. 서비스 레지스트리 - Eureka
-    1.1.1. 서비스 바인더 - Ribbon
-    1.1.1. 소프트웨어 컴포넌트 동적 바인딩 - Spring Cloud (Dependency Injection)
+  1. IAM
+  1. API G/W
+    1. Netflix Zuul
+  1. MSA 간 동적 바인딩 처리
+    1. 서비스 레지스트리 - Eureka
+    1. 서비스 바인더 - Ribbon
+    1. 소프트웨어 컴포넌트 동적 바인딩 - Spring Cloud (Dependency Injection)
 1. 프론트엔드 프레임워크
   1. 프론트엔드의 역할 - Aggregator for micro-services
   1. 프로트엔드의 요구사항
