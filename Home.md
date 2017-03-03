@@ -39,3 +39,8 @@ Netflix OSS 와 Spring Cloud 를 기반한 MSA 아키텍처
     1. Polymer - Java mapping - metaworks
 1. 미터링 / 빌링
 1. CI/CD
+
+# 성공사례
+1. http://blog.christianposta.com/microservices/the-real-success-story-of-microservices-architectures/
+1. https://www.nginx.com/blog/microservices-at-netflix-architectural-best-practices/
+1. https://dzone.com/articles/microservices-basics
