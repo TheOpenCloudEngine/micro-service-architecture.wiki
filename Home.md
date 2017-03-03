@@ -22,13 +22,13 @@ Netflix OSS 와 Spring Cloud 를 기반한 MSA 아키텍처
     1.1.1. 서비스 바인더 - Ribbon
     1.1.1. 소프트웨어 컴포넌트 동적 바인딩 - Spring Cloud (Dependency Injection)
 1. 프론트엔드 프레임워크
-  1.1. 프론트엔드의 역할 - Aggregator for micro-services
-  1.1. 프로트엔드의 요구사항
-    1.1.1. 원-페이지 애플리케이션
-    1.1.1. N-Screen, 반응형 웹
-    1.1.1. 실시간성
-  1.1. 추세 - Web Components 표준 기반의 Front-end framework
-    1.1.1. Polymer
-    1.1.1. Polymer - Java mapping - metaworks
+  1. 프론트엔드의 역할 - Aggregator for micro-services
+  1. 프로트엔드의 요구사항
+    1. 원-페이지 애플리케이션
+    1. N-Screen, 반응형 웹
+    1. 실시간성
+  1. 추세 - Web Components 표준 기반의 Front-end framework
+    1. Polymer
+    1. Polymer - Java mapping - metaworks
 1. 미터링 / 빌링
 1. CI/CD
